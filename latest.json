@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "takenAt": "2026-11-29T00:35:03.420Z",
+  "takenAt": "2026-11-29T08:43:01.134Z",
   "network": "mainnet",
   "gateway": "rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw",
-  "xrplLedger": 108638820,
+  "xrplLedger": 108646360,
   "report": {
     "gatewayBalanceDrops": "1629546623792",
     "ledgerReserveDrops": "47000000",
