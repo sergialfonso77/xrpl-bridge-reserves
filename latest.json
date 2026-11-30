@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "takenAt": "2026-11-30T08:12:45.217Z",
+  "takenAt": "2026-11-30T21:24:26.701Z",
   "network": "mainnet",
   "gateway": "rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw",
-  "xrplLedger": 108668126,
+  "xrplLedger": 108680148,
   "report": {
-    "gatewayBalanceDrops": "1629707412638",
-    "ledgerReserveDrops": "43600000",
-    "backingDrops": "1629663812638",
-    "outstandingDrops": "1622111834349",
-    "surplusDrops": "7551978289",
-    "collateralRatio": 1.004655,
+    "gatewayBalanceDrops": "1629702194379",
+    "ledgerReserveDrops": "46800000",
+    "backingDrops": "1629655394379",
+    "outstandingDrops": "1622112071050",
+    "surplusDrops": "7543323329",
+    "collateralRatio": 1.00465,
     "status": "backed"
   },
   "human": {
-    "gatewayBalanceXrp": "1629707.412638",
-    "backingXrp": "1629663.812638",
-    "outstandingXrp": "1622111.834349",
-    "surplusXrp": "7551.978289"
+    "gatewayBalanceXrp": "1629702.194379",
+    "backingXrp": "1629655.394379",
+    "outstandingXrp": "1622112.07105",
+    "surplusXrp": "7543.323329"
   },
   "outstanding": [
     {
       "chain": "hedera",
       "method": "its hub tracked supply",
-      "drops": "12999490"
+      "drops": "13009490"
     },
     {
       "chain": "stellar",
       "method": "its hub tracked supply",
-      "drops": "23838354640"
+      "drops": "23838543341"
     },
     {
       "chain": "xrpl-evm",
       "method": "cosmos bank supply of axrp",
-      "drops": "1598260480219"
+      "drops": "1598260518219"
     }
   ],
   "unmeasured": [],
