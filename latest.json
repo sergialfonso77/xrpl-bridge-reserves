@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "takenAt": "2026-12-03T11:31:20.644Z",
+  "takenAt": "2026-12-04T07:52:34.893Z",
   "network": "mainnet",
   "gateway": "rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw",
-  "xrplLedger": 108736462,
+  "xrplLedger": 108754874,
   "report": {
-    "gatewayBalanceDrops": "1631003610569",
-    "ledgerReserveDrops": "42200000",
-    "backingDrops": "1630961410569",
-    "outstandingDrops": "1623426114650",
-    "surplusDrops": "7535295919",
-    "collateralRatio": 1.004641,
+    "gatewayBalanceDrops": "1634444985259",
+    "ledgerReserveDrops": "43600000",
+    "backingDrops": "1634401385259",
+    "outstandingDrops": "1626882424612",
+    "surplusDrops": "7518960647",
+    "collateralRatio": 1.004621,
     "status": "backed"
   },
   "human": {
-    "gatewayBalanceXrp": "1631003.610569",
-    "backingXrp": "1630961.410569",
-    "outstandingXrp": "1623426.11465",
-    "surplusXrp": "7535.295919"
+    "gatewayBalanceXrp": "1634444.985259",
+    "backingXrp": "1634401.385259",
+    "outstandingXrp": "1626882.424612",
+    "surplusXrp": "7518.960647"
   },
   "outstanding": [
     {
@@ -28,12 +28,12 @@
     {
       "chain": "stellar",
       "method": "its hub tracked supply",
-      "drops": "25056026308"
+      "drops": "27170505026"
     },
     {
       "chain": "xrpl-evm",
       "method": "cosmos bank supply of axrp",
-      "drops": "1598357066369"
+      "drops": "1599698897613"
     }
   ],
   "unmeasured": [],
