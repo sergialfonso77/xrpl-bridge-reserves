@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "takenAt": "2026-12-20T19:18:27.783Z",
+  "takenAt": "2026-12-20T23:29:59.170Z",
   "network": "mainnet",
   "gateway": "rfmS3zqrQrka8wVyhXifEeyTwe8AMz2Yhw",
-  "xrplLedger": 109123398,
+  "xrplLedger": 109127301,
   "report": {
-    "gatewayBalanceDrops": "1626025858583",
-    "ledgerReserveDrops": "48600000",
-    "backingDrops": "1625977258583",
+    "gatewayBalanceDrops": "1626025693583",
+    "ledgerReserveDrops": "48400000",
+    "backingDrops": "1625977293583",
     "outstandingDrops": "1618579192974",
-    "surplusDrops": "7398065609",
+    "surplusDrops": "7398100609",
     "collateralRatio": 1.00457,
     "status": "backed"
   },
   "human": {
-    "gatewayBalanceXrp": "1626025.858583",
-    "backingXrp": "1625977.258583",
+    "gatewayBalanceXrp": "1626025.693583",
+    "backingXrp": "1625977.293583",
     "outstandingXrp": "1618579.192974",
-    "surplusXrp": "7398.065609"
+    "surplusXrp": "7398.100609"
   },
   "outstanding": [
     {
